@@ -1,0 +1,9 @@
+langgraph
+langchain
+python-dotenv
+fastapi[standard]
+websockets
+langchain-google-genai
+google-genai
+pyaudio
+uvicorn
